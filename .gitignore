@@ -1,0 +1,169 @@
+# ==============================
+# Dependencies
+# ==============================
+node_modules/
+.pnp
+.pnp.js
+*.egg-info/
+.installed.cfg
+*.egg
+.python-version
+Pipfile.lock
+poetry.lock
+.pdm.toml
+__pypackages__/
+.npm
+.yarn-integrity
+
+# ==============================
+# Build outputs and distributions
+# ==============================
+/build
+/dist
+/coverage
+*.so
+*.tgz
+.wheels/
+pip-wheel-metadata/
+.next/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+
+# ==============================
+# Python specific
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.manifest
+*.spec
+*.mo
+*.pot
+instance/
+.webassets-cache
+.scrapy
+docs/_build/
+target/
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+celerybeat-schedule
+celerybeat.pid
+*.sage.py
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# ==============================
+# Environments and configuration
+# ==============================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+local_settings.py
+settings.local.py
+
+# ==============================
+# Testing and coverage
+# ==============================
+.tox
+.nox
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis
+.pytest_cache
+/htmlcov
+
+# ==============================
+# Logs and runtime data
+# ==============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==============================
+# Cache files
+# ==============================
+.cache
+.parcel-cache
+.eslintcache
+.tern-port
+
+# ==============================
+# IDE and editor files
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==============================
+# OS generated files
+# ==============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==============================
+# Temporary and backup files
+# ==============================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ==============================
+# Database files (SQLite)
+# ==============================
+*.db
+*.sqlite3
+
+# ==============================
+# Project specific ignores
+# ==============================
+# Add any additional project-specific files/directories here
