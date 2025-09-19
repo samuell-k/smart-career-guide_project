@@ -1,4 +1,4 @@
-=======  requirements ======
+# Install all requirements with: pip install -r requirements.txt
 Flask==2.3.3
 Flask-CORS==4.0.0
 mysql-connector-python==8.1.0
@@ -20,6 +20,3 @@ six==1.16.0
 python-dateutil==2.8.2
 pytz==2023.3
 requests==2.31.0
-
-===== runn this one command to insall all  ======
-pip install -r requirements.txt

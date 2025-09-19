@@ -39,7 +39,7 @@ app.config['JWT_ACCESS_TOKEN_EXPIRES'] = int(os.getenv('JWT_ACCESS_TOKEN_EXPIRES
 # Test ApiFreeLLM availability
 try:
     test_response = apifreellm_client.chat("Hello")
-    print("✅ ApiFreeLLM API configured successfully - Free AI service ready")
+    # print("✅ ApiFreeLLM API configured successfully - Free AI service ready")
     ai_available = True
 except Exception as e:
     print(f"⚠️ ApiFreeLLM API test failed: {str(e)}")

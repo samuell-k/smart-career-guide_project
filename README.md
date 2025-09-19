@@ -182,3 +182,6 @@ smart-career-guide/
 **Happy Career Planning!**
 
 Made with  by the Smart Career Guide Team
+
+$ pip install --upgrade numpy scikit-
+$ pip install scikit-learn==1.7.1
